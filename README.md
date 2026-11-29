@@ -1,2 +1,2 @@
-# nozim-crm
+Menga NOZIM CRM loyihasini to‘liq yaratib ber. Bu Android va iPhone telefonlarda o‘rnatiladigan PWA ilova bo‘lsin. Internet bo‘lmaganda ham ishlasin. Excel qarzdorlik fayllarini yuklash va o‘qish, mijoz ismi, telefon raqami, qarzi, to‘lov muddati va kechikkan kunlarini ko‘rsatish imkoniyati bo‘lsin. Har 3 kunda yangi Excel fayl yuklanganda ma’lumotlarni yangilasin. O‘zbek tilida, sodda va chiroyli interfeys yarat. Barcha kerakli fayllarni yaratib, ishlaydigan holatga keltir.# nozim-crm
 Private
