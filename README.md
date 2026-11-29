@@ -1,0 +1,2 @@
+# nozim-crm
+Private
